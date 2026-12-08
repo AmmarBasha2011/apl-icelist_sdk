@@ -1,0 +1,20 @@
+{
+  "name": "icelist_sdk",
+  "package": "icelist-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة icelist_sdk — مكتبة icelist للغة APL للغة APL",
+  "description": "مكتبة icelist للغة APL. كلمات عربية للغة APL تلف حزمة icelist.",
+  "entry": "icelist_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "icelist-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "icelist_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-icelist_sdk"
+}
