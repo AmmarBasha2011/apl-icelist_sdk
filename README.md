@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة icelist_sdk للغة APL
 
 مكتبة icelist للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `icelist`.
